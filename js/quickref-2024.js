@@ -62,7 +62,16 @@ function init2024Quickref() {
   fill("basic-bonus-actions-2024", window.DND2024_BONUS_ACTIONS || [], "Bonus Action");
   fill("basic-reactions-2024", window.DND2024_REACTIONS || [], "Reaction");
   fill("basic-conditions-2024", window.DND2024_CONDITIONS || [], "Condition");
-  fill("basic-environment-2024", window.DND2024_ENVIRONMENT || [], "Environment");
+  const environmentGroups = {
+    obscured: "basic-environment-obscured-2024",
+    light: "basic-environment-light-2024",
+    senses: "basic-environment-senses-2024",
+    cover: "basic-environment-cover-2024",
+    hazards: "basic-environment-hazards-2024"
+  };
+  Object.entries(environmentGroups).forEach(([group, id]) => {
+    fill(id, (window.DND2024_ENVIRONMENT || []).filter(entry => entry.group === group), "Environment");
+  });
   document.getElementById("modal").addEventListener("click", hide2024Modal);
   document.addEventListener("keydown", e => { if (e.key === "Escape") { document.body.classList.remove("modal-open"); document.getElementById("modal").classList.remove("modal-visible"); } });
 }
