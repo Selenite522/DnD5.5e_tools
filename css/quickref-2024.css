@@ -204,3 +204,31 @@
     margin-bottom: 12px;
   }
 }
+
+/* The original stylesheet adds clearfix pseudo-elements to every
+   .section-row. In a CSS Grid these become real grid items and occupy
+   the first cell, leaving the first entry shifted to column two.
+   Disable the clearfix only on the rows converted to Grid above. */
+#basic-movement-2024::before,
+#basic-movement-2024::after,
+#basic-actions-2024::before,
+#basic-actions-2024::after,
+#basic-bonus-actions-2024::before,
+#basic-bonus-actions-2024::after,
+#basic-reactions-2024::before,
+#basic-reactions-2024::after,
+#basic-conditions-2024::before,
+#basic-conditions-2024::after,
+#basic-environment-obscured-2024::before,
+#basic-environment-obscured-2024::after,
+#basic-environment-light-2024::before,
+#basic-environment-light-2024::after,
+#basic-environment-senses-2024::before,
+#basic-environment-senses-2024::after,
+#basic-environment-cover-2024::before,
+#basic-environment-cover-2024::after,
+#basic-environment-hazards-2024::before,
+#basic-environment-hazards-2024::after {
+  content: none;
+  display: none;
+}
