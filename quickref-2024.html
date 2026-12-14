@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>D&D 5e (2024) Quick Reference</title>
+  <link rel="stylesheet" href="css/quickref.css">
+  <link rel="stylesheet" href="css/icons.css">
+  <link href="https://fonts.googleapis.com/css?family=Noto+Sans:400,700,400italic,700italic" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Lora:700" rel="stylesheet">
+</head>
+<body class="page-background">
+<div id="wrapper">
+  <div class="page fontsize" data-size="fullscreen">
+    <div id="section-action" class="section-container">
+      <div class="section-title">Action <span class="float-right">1/turn</span></div>
+      <div class="section-content">
+        <div class="section-row section-subtitle text fontsize">On your turn, you can take one action. Choose from the actions below or a special action granted by a feature.</div>
+        <div class="section-row" id="basic-actions-2024"></div>
+      </div>
+    </div>
+    <div id="section-condition" class="section-container">
+      <div class="section-title">Conditions</div>
+      <div class="section-content">
+        <div class="section-row section-subtitle text fontsize">Conditions alter a creature's capabilities. The 2024 rules define 15 conditions.</div>
+        <div class="section-row" id="basic-conditions-2024"></div>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="modal" tabindex="-1">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog modalsize">
+      <div class="section-container modal-container" id="modal-container">
+        <div class="section-title" id="modal-title">Rule detail</div>
+        <div class="section-content">
+          <div class="section-row section-subtitle text" id="modal-subtitle"></div>
+          <div class="section-row text"><div id="modal-bullets"></div></div>
+          <div class="section-row text" id="modal-reference"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="rulesets/2024/actions.js"></script>
+<script src="rulesets/2024/conditions.js"></script>
+<script src="js/quickref-2024.js"></script>
+</body>
+</html>
