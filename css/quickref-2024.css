@@ -3,16 +3,24 @@
 
 /* Responsive item grids: prevent fixed-height text from colliding at
    intermediate viewport widths. */
+#basic-movement-2024,
 #basic-actions-2024,
-#basic-conditions-2024 {
+#basic-bonus-actions-2024,
+#basic-reactions-2024,
+#basic-conditions-2024,
+#basic-environment-2024 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
   column-gap: 8px;
   row-gap: 4px;
 }
 
+#basic-movement-2024 .item,
 #basic-actions-2024 .item,
-#basic-conditions-2024 .item {
+#basic-bonus-actions-2024 .item,
+#basic-reactions-2024 .item,
+#basic-conditions-2024 .item,
+#basic-environment-2024 .item {
   float: none;
   width: auto;
   height: auto;
@@ -21,17 +29,29 @@
   min-width: 0;
 }
 
+#basic-movement-2024 .item-text-container,
 #basic-actions-2024 .item-text-container,
-#basic-conditions-2024 .item-text-container {
+#basic-bonus-actions-2024 .item-text-container,
+#basic-reactions-2024 .item-text-container,
+#basic-conditions-2024 .item-text-container,
+#basic-environment-2024 .item-text-container {
   min-width: 0;
   height: auto;
   overflow: visible;
 }
 
+#basic-movement-2024 .item-title,
+#basic-movement-2024 .item-desc,
 #basic-actions-2024 .item-title,
 #basic-actions-2024 .item-desc,
+#basic-bonus-actions-2024 .item-title,
+#basic-bonus-actions-2024 .item-desc,
+#basic-reactions-2024 .item-title,
+#basic-reactions-2024 .item-desc,
 #basic-conditions-2024 .item-title,
-#basic-conditions-2024 .item-desc {
+#basic-conditions-2024 .item-desc,
+#basic-environment-2024 .item-title,
+#basic-environment-2024 .item-desc {
   white-space: normal;
   overflow: visible;
   text-overflow: clip;
@@ -112,8 +132,12 @@
 }
 
 @media (max-width: 479px) {
+  #basic-movement-2024,
   #basic-actions-2024,
-  #basic-conditions-2024 {
+  #basic-bonus-actions-2024,
+  #basic-reactions-2024,
+  #basic-conditions-2024,
+  #basic-environment-2024 {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -128,8 +152,12 @@
 }
 
 @media (min-width: 480px) and (max-width: 767px) {
+  #basic-movement-2024,
   #basic-actions-2024,
-  #basic-conditions-2024 {
+  #basic-bonus-actions-2024,
+  #basic-reactions-2024,
+  #basic-conditions-2024,
+  #basic-environment-2024 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
