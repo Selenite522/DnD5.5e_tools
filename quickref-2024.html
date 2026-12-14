@@ -13,11 +13,32 @@
 <body class="page-background">
 <div id="wrapper">
   <div class="page fontsize" data-size="fullscreen">
+    <div id="section-movement" class="section-container">
+      <div class="section-title">Movement <span class="float-right">limited by Speed</span></div>
+      <div class="section-content">
+        <div class="section-row section-subtitle text fontsize">Move up to your Speed on your turn. You can split movement around your action and Bonus Action.</div>
+        <div class="section-row" id="basic-movement-2024"></div>
+      </div>
+    </div>
     <div id="section-action" class="section-container">
       <div class="section-title">Action <span class="float-right">1/turn</span></div>
       <div class="section-content">
         <div class="section-row section-subtitle text fontsize">On your turn, you can take one action. Choose from the actions below or a special action granted by a feature.</div>
         <div class="section-row" id="basic-actions-2024"></div>
+      </div>
+    </div>
+    <div id="section-bonus-action" class="section-container">
+      <div class="section-title">Bonus Actions <span class="float-right">max. 1/turn</span></div>
+      <div class="section-content">
+        <div class="section-row section-subtitle text fontsize">A Bonus Action is available only when a rule explicitly grants one.</div>
+        <div class="section-row" id="basic-bonus-actions-2024"></div>
+      </div>
+    </div>
+    <div id="section-reaction" class="section-container">
+      <div class="section-title">Reactions <span class="float-right">1 until your next turn</span></div>
+      <div class="section-content">
+        <div class="section-row section-subtitle text fontsize">A Reaction responds to a defined trigger and normally occurs immediately after it.</div>
+        <div class="section-row" id="basic-reactions-2024"></div>
       </div>
     </div>
     <div id="section-condition" class="section-container">
@@ -40,8 +61,19 @@
         </div>
       </div>
     </div>
+    <div id="section-environment" class="section-container">
+      <div class="section-title">Environmental Effects</div>
+      <div class="section-content">
+        <div class="section-row section-subtitle text fontsize">Light, obscuration, special senses, and cover.</div>
+        <div class="section-row" id="basic-environment-2024"></div>
+      </div>
+    </div>
   </div>
 </div>
+<script src="rulesets/2024/movement.js"></script>
+<script src="rulesets/2024/bonus-actions.js"></script>
+<script src="rulesets/2024/reactions.js"></script>
+<script src="rulesets/2024/environment.js"></script>
 <script src="rulesets/2024/actions.js"></script>
 <script src="rulesets/2024/conditions.js"></script>
 <script src="js/quickref-2024.js"></script>
