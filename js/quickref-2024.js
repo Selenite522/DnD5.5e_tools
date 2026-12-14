@@ -1,0 +1,51 @@
+function add2024Item(parent, data, type) {
+  const item = document.createElement("div");
+  item.className = "item itemsize";
+  item.innerHTML = '<div class="item-icon iconsize icon-' + (data.icon || "perspective-dice-six-faces-one") + '"></div><div class="item-text-container text"><div class="item-title"></div><div class="item-desc"></div></div>';
+  item.querySelector(".item-title").textContent = data.title || "";
+  item.querySelector(".item-desc").textContent = data.subtitle || "";
+  item.addEventListener("click", () => show2024Modal(data, type));
+  parent.appendChild(item);
+}
+function show2024Modal(data, type) {
+  document.body.classList.add("modal-open");
+  document.getElementById("modal").classList.add("modal-visible");
+  const title = document.getElementById("modal-title");
+  title.textContent = data.title || "";
+  const tag = document.createElement("span");
+  tag.className = "float-right";
+  tag.textContent = type;
+  title.appendChild(tag);
+  document.getElementById("modal-subtitle").textContent = data.description || data.subtitle || "";
+  const bullets = document.getElementById("modal-bullets");
+  bullets.replaceChildren();
+  (data.bullets || []).forEach((line) => {
+    const p = document.createElement("p");
+    p.className = "fontsize";
+    p.textContent = line;
+    bullets.appendChild(p);
+  });
+  const reference = document.getElementById("modal-reference");
+  reference.replaceChildren();
+  if (data.url) {
+    const a = document.createElement("a");
+    a.href = data.url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.textContent = data.reference || "Rules reference";
+    reference.appendChild(a);
+  } else reference.textContent = data.reference || "";
+}
+function hide2024Modal(event) {
+  if (event.target.closest(".modal-dialog")) return;
+  document.body.classList.remove("modal-open");
+  document.getElementById("modal").classList.remove("modal-visible");
+}
+function init2024Quickref() {
+  const fill = (id, entries, type) => entries.forEach(entry => add2024Item(document.getElementById(id), entry, type));
+  fill("basic-actions-2024", window.DND2024_ACTIONS || [], "Action");
+  fill("basic-conditions-2024", window.DND2024_CONDITIONS || [], "Condition");
+  document.getElementById("modal").addEventListener("click", hide2024Modal);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { document.body.classList.remove("modal-open"); document.getElementById("modal").classList.remove("modal-visible"); } });
+}
+window.addEventListener("DOMContentLoaded", init2024Quickref);
