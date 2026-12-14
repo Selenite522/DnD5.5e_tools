@@ -11,11 +11,14 @@ function show2024Modal(data, type) {
   document.body.classList.add("modal-open");
   document.getElementById("modal").classList.add("modal-visible");
   const title = document.getElementById("modal-title");
-  title.textContent = data.title || "";
+  title.replaceChildren();
+  const titleText = document.createElement("span");
+  titleText.className = "modal-title-text";
+  titleText.textContent = data.title || "";
   const tag = document.createElement("span");
-  tag.className = "float-right";
+  tag.className = "modal-type";
   tag.textContent = type;
-  title.appendChild(tag);
+  title.append(titleText, tag);
   document.getElementById("modal-subtitle").textContent = data.description || data.subtitle || "";
   const bullets = document.getElementById("modal-bullets");
   bullets.replaceChildren();
