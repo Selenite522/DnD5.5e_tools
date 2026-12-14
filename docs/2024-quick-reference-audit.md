@@ -94,3 +94,10 @@ Source checks: official 2024 Rules Glossary entries for Speed, Flying, High Jump
 
 
 A subsequent consistency check also verified every data icon against the original icon stylesheet; missing icon names were replaced with available assets. The Help action now specifies that the assisted ally must be near enough for verbal or physical assistance. The Bonus Action summary was narrowed to the glossary-supported rule that a creature can take at most one and only when a rule grants one.
+
+
+## Movement, hazards, and condition cross-check — December 2026
+
+Added the 2024 rules for moving through other creatures' spaces and three core environmental hazards: Falling, Burning, and Suffocation. Expanded the Influence action to include the creature's attitude and the relevant ability checks. Clarified weapon equip/unequip timing during the Attack action and added the Speed 0 effect to Paralyzed.
+
+The Help action intentionally remains limited to the two options in the Rules Glossary: assisting an ability check or an attack roll. Administering first aid is a separate rule associated with a creature knocked unconscious by a melee attack, not a third Help option.
