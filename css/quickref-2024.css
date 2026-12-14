@@ -8,8 +8,16 @@
 #basic-bonus-actions-2024,
 #basic-reactions-2024,
 #basic-conditions-2024,
-#basic-environment-2024 {
+#basic-environment-obscured-2024,
+#basic-environment-light-2024,
+#basic-environment-senses-2024,
+#basic-environment-cover-2024,
+#basic-environment-hazards-2024 {
   display: grid;
+  direction: ltr;
+  grid-auto-flow: row;
+  justify-content: start;
+  justify-items: start;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
   column-gap: 8px;
   row-gap: 4px;
@@ -20,7 +28,11 @@
 #basic-bonus-actions-2024 .item,
 #basic-reactions-2024 .item,
 #basic-conditions-2024 .item,
-#basic-environment-2024 .item {
+#basic-environment-obscured-2024 .item,
+#basic-environment-light-2024 .item,
+#basic-environment-senses-2024 .item,
+#basic-environment-cover-2024 .item,
+#basic-environment-hazards-2024 .item {
   float: none;
   width: auto;
   height: auto;
@@ -34,7 +46,11 @@
 #basic-bonus-actions-2024 .item-text-container,
 #basic-reactions-2024 .item-text-container,
 #basic-conditions-2024 .item-text-container,
-#basic-environment-2024 .item-text-container {
+#basic-environment-obscured-2024 .item,
+#basic-environment-light-2024 .item,
+#basic-environment-senses-2024 .item,
+#basic-environment-cover-2024 .item,
+#basic-environment-hazards-2024 .item-text-container {
   min-width: 0;
   height: auto;
   overflow: visible;
@@ -50,8 +66,16 @@
 #basic-reactions-2024 .item-desc,
 #basic-conditions-2024 .item-title,
 #basic-conditions-2024 .item-desc,
-#basic-environment-2024 .item-title,
-#basic-environment-2024 .item-desc {
+#basic-environment-obscured-2024 .item,
+#basic-environment-light-2024 .item,
+#basic-environment-senses-2024 .item,
+#basic-environment-cover-2024 .item,
+#basic-environment-hazards-2024 .item-title,
+#basic-environment-obscured-2024 .item,
+#basic-environment-light-2024 .item,
+#basic-environment-senses-2024 .item,
+#basic-environment-cover-2024 .item,
+#basic-environment-hazards-2024 .item-desc {
   white-space: normal;
   overflow: visible;
   text-overflow: clip;
@@ -137,7 +161,11 @@
   #basic-bonus-actions-2024,
   #basic-reactions-2024,
   #basic-conditions-2024,
-  #basic-environment-2024 {
+  #basic-environment-obscured-2024,
+  #basic-environment-light-2024,
+  #basic-environment-senses-2024,
+  #basic-environment-cover-2024,
+  #basic-environment-hazards-2024 {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -157,7 +185,11 @@
   #basic-bonus-actions-2024,
   #basic-reactions-2024,
   #basic-conditions-2024,
-  #basic-environment-2024 {
+  #basic-environment-obscured-2024,
+  #basic-environment-light-2024,
+  #basic-environment-senses-2024,
+  #basic-environment-cover-2024,
+  #basic-environment-hazards-2024 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
