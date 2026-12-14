@@ -101,3 +101,6 @@ A subsequent consistency check also verified every data icon against the origina
 Added the 2024 rules for moving through other creatures' spaces and three core environmental hazards: Falling, Burning, and Suffocation. Expanded the Influence action to include the creature's attitude and the relevant ability checks. Clarified weapon equip/unequip timing during the Attack action and added the Speed 0 effect to Paralyzed.
 
 The Help action intentionally remains limited to the two options in the Rules Glossary: assisting an ability check or an attack roll. Administering first aid is a separate rule associated with a creature knocked unconscious by a melee attack, not a third Help option.
+
+
+Search and Study were also tightened to match the 2024 glossary tables: Search uses a Wisdom check with suggested skills for state of mind, ailments, concealed things, tracks, or food; Study uses an Intelligence check with suggested knowledge areas. Influence now includes attitude modifiers, the default DC, and the retry delay after a failed check.
