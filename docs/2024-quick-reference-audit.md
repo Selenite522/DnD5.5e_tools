@@ -35,7 +35,7 @@ The following differences are known from the 2024 Basic Rules and must be handle
 | Actions | Replace the 2014 action list with the 2024 list, including Influence, Magic, Study, and Utilize. |
 | Grappling and shoving | Treat these as options within the Unarmed Strike rules, not special attacks replacing attacks under the old contested-check procedure. |
 | Hide | Use the 2024 Hide action requirements and the hidden condition interaction; do not retain the old general Stealth-check summary. |
-| Help | Include the 2024 first-aid option as well as assistance with checks and attack rolls. |
+| Help | Use the 2024 options: assist an ability check using one of your skill or tool proficiencies, or assist an attack roll by distracting an enemy. |
 | Exhaustion | Use six cumulative levels, with a −2 penalty to D20 Tests and a 5-foot Speed reduction per level. |
 | Grappled | Update the condition and escape procedure to the 2024 glossary. |
 | Prone | Update the righting-yourself movement cost and wording. |
