@@ -1,0 +1,68 @@
+# 2024 Quick Reference — Source Audit
+
+## Starting point
+
+This project is based on the existing DungeonMasterTools quick reference. The existing `quickref.html` page is a compact, responsive reference sheet with clickable entries that open a shared detail modal. Its presentation is driven by `css/quickref.css`; its interaction logic is in `js/quickref.js`; and its rule entries are held in separate JavaScript data files.
+
+The original page's visible groups are:
+
+1. Movement
+2. Actions
+3. Bonus actions
+4. Reactions
+5. Conditions
+6. Environmental effects — obscuration, illumination, senses, and cover
+
+The existing data is 2014-era D&D 5e. It must not be relabelled as 2024 content without rules review.
+
+## Architecture decision
+
+Keep the existing visual language and interaction model, but separate presentation from rules content.
+
+- Each ruleset has its own manifest and data modules.
+- Shared UI components render entries and detail modals.
+- Ruleset selection determines which content is loaded.
+- Source references are stored per entry.
+- Future rulesets (including Dark Matter) can add their own modules without changing the shared UI.
+- The 2014 source content remains available as a separate ruleset during development; it is not silently overwritten.
+
+## 2024 rules audit priorities
+
+The following differences are known from the 2024 Basic Rules and must be handled in the relevant entries:
+
+| Area | Required 2024 treatment |
+|---|---|
+| Actions | Replace the 2014 action list with the 2024 list, including Influence, Magic, Study, and Utilize. |
+| Grappling and shoving | Treat these as options within the Unarmed Strike rules, not special attacks replacing attacks under the old contested-check procedure. |
+| Hide | Use the 2024 Hide action requirements and the hidden condition interaction; do not retain the old general Stealth-check summary. |
+| Help | Include the 2024 first-aid option as well as assistance with checks and attack rolls. |
+| Exhaustion | Use the 10-level? No — the 2024 condition has six levels, with D20 Test and Speed penalties scaling by level. |
+| Grappled | Update the condition and escape procedure to the 2024 glossary. |
+| Prone | Update the righting-yourself movement cost and wording. |
+| Invisible | Reflect the 2024 condition's relationship to hiding and the Invisible condition. |
+| Bonus actions | Do not imply a character can always take a bonus action; it remains feature- or rule-granted. |
+| Reactions | Use the 2024 timing rule: a creature regains its Reaction at the start of its turn. |
+| Object interaction | Use the Utilize action for a second time-limited object interaction, while preserving the free interaction during movement or an action. |
+| Shields | Equipping or removing a shield uses the Utilize action in the 2024 equipment rules. |
+
+This is an initial checklist, not a completed rules verification. Each displayed entry must be checked against the 2024 Rules Glossary and Playing the Game sections, with applicable official errata reviewed before release.
+
+## Source hierarchy
+
+1. 2024 Player's Handbook, including official errata.
+2. Official D&D 2024 Basic Rules / Rules Glossary for freely accessible cross-checking.
+3. SRD 5.2.1 where the rule is included and the licensed text is suitable for reference.
+4. Secondary sources only to identify issues, never as the final authority.
+
+## Content and licensing
+
+The original project's MIT licence must remain with the adapted code. The 2024 rules text is separately copyrighted. The app should use concise original summaries and references rather than reproducing substantial passages from the Player's Handbook.
+
+## Acceptance criteria
+
+- The layout remains recognisably faithful to the original quick reference.
+- Every rules entry is explicitly assigned to a ruleset.
+- No 2014 mechanic remains in the 2024 dataset unless it is confirmed unchanged.
+- Entries link to a source reference and identify the relevant book/section or page where practical.
+- The interface works on mobile and desktop.
+- Adding a Dark Matter rules module does not require rewriting the shared interface.
