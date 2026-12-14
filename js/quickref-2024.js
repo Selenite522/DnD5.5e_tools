@@ -6,7 +6,8 @@ function add2024Item(parent, data, type) {
   item.querySelector(".item-desc").textContent = data.subtitle || "";
   item.addEventListener("click", () => {
     const section = parent.closest(".section-container");
-    const color = section ? getComputedStyle(section).backgroundColor : "#000";
+    const titleBar = section ? section.querySelector(".section-title") : null;
+    const color = titleBar ? getComputedStyle(titleBar).backgroundColor : "#000";
     show2024Modal(data, type, color);
   });
   parent.appendChild(item);
