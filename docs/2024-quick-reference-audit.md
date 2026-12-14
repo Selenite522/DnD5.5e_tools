@@ -79,3 +79,15 @@ The initial Actions and Conditions modules were cross-checked against the offici
 - Help: removed a first-aid claim not supported by the glossary entry used as the module's source.
 
 Primary references: [2024 Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary) and [Playing the Game](https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game).
+
+
+## Follow-up verification pass — December 2026
+
+Additional checks against the official 2024 Rules Glossary corrected and expanded these summaries:
+
+- Movement: clarified switching between multiple Speeds; added Flying; expanded High Jump reach and the optional Long Jump obstacle check.
+- Environmental effects: added Tremorsense; corrected Darkvision to include Dim Light as Bright Light; clarified Blindsight's ability to see while Blinded or in Darkness.
+- Conditions: clarified the Invisible condition's rules effect, added Speed 0 to Petrified, and clarified that Stunned prevents movement.
+- Modal accent colour: read the colour from the clicked section's title bar rather than the section container, so sections with coloured title bars pass the correct colour to the modal.
+
+Source checks: official 2024 Rules Glossary entries for Speed, Flying, High Jump, Long Jump, Darkvision, Blindsight, Tremorsense, Grappled, and conditions.
