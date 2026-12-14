@@ -70,7 +70,12 @@ function init2024Quickref() {
     hazards: "basic-environment-hazards-2024"
   };
   Object.entries(environmentGroups).forEach(([group, id]) => {
-    fill(id, (window.DND2024_ENVIRONMENT || []).filter(entry => entry.group === group), "Environment");
+    const entries = (window.DND2024_ENVIRONMENT || []).filter(entry => entry.group === group);
+    if (group === "hazards") {
+      const order = ["Malnutrition", "Dehydration", "Burning", "Falling", "Suffocation"];
+      entries.sort((a, b) => order.indexOf(a.title) - order.indexOf(b.title));
+    }
+    fill(id, entries, "Environment");
   });
   document.getElementById("modal").addEventListener("click", hide2024Modal);
   document.addEventListener("keydown", e => { if (e.key === "Escape") { document.body.classList.remove("modal-open"); document.getElementById("modal").classList.remove("modal-visible"); } });
