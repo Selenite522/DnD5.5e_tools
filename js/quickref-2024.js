@@ -4,12 +4,22 @@ function add2024Item(parent, data, type) {
   item.innerHTML = '<div class="item-icon iconsize icon-' + (data.icon || "perspective-dice-six-faces-one") + '"></div><div class="item-text-container text"><div class="item-title"></div><div class="item-desc"></div></div>';
   item.querySelector(".item-title").textContent = data.title || "";
   item.querySelector(".item-desc").textContent = data.subtitle || "";
-  item.addEventListener("click", () => show2024Modal(data, type));
+  item.addEventListener("click", () => {
+    const section = parent.closest(".section-container");
+    const color = section ? getComputedStyle(section).backgroundColor : "#000";
+    show2024Modal(data, type, color);
+  });
   parent.appendChild(item);
 }
-function show2024Modal(data, type) {
+function show2024Modal(data, type, color) {
   document.body.classList.add("modal-open");
-  document.getElementById("modal").classList.add("modal-visible");
+  const modal = document.getElementById("modal");
+  modal.classList.add("modal-visible");
+  const container = document.getElementById("modal-container");
+  container.style.backgroundColor = color;
+  container.style.borderColor = color;
+  const backdrop = document.getElementById("modal-backdrop");
+  backdrop.style.height = window.innerHeight + "px";
   const title = document.getElementById("modal-title");
   title.replaceChildren();
   const titleText = document.createElement("span");
