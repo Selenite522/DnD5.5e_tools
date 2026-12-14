@@ -1,7 +1,7 @@
 {
   "id": "dnd-2024",
   "name": "D&D 5e (2024)",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "in-development",
   "description": "2024 fifth-edition quick reference. Rules summaries are original paraphrases with links to official references.",
   "modules": [
