@@ -1,0 +1,39 @@
+/* 2024 modal heading layout: keep the rule name and category distinct. */
+#modal-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: auto;
+  min-height: 32px;
+  line-height: 1.2;
+}
+
+#modal-title .modal-title-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#modal-title .modal-type {
+  flex: 0 0 auto;
+  margin-left: auto;
+  font-family: 'Noto Sans', 'Myriad Pro', Calibri, Helvetica, Arial, sans-serif;
+  font-size: 0.7em;
+  font-variant: normal;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media (max-width: 479px) {
+  #modal-title {
+    gap: 8px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  #modal-title .modal-type {
+    font-size: 0.65em;
+  }
+}
