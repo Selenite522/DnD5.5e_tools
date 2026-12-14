@@ -104,3 +104,8 @@ The Help action intentionally remains limited to the two options in the Rules Gl
 
 
 Search and Study were also tightened to match the 2024 glossary tables: Search uses a Wisdom check with suggested skills for state of mind, ailments, concealed things, tracks, or food; Study uses an Intelligence check with suggested knowledge areas. Influence now includes attitude modifiers, the default DC, and the retry delay after a failed check.
+
+
+## Environmental hazards and final data integrity pass — December 2026
+
+Added Dehydration and Malnutrition alongside Falling, Burning, and Suffocation. Expanded the standard Unarmed Strike grapple escape DC, clarified that Difficult Terrain does not stack, and verified all 59 entries across the six modules have icons present in the original icon stylesheet. The 2024 ruleset manifest is now version 0.3.0 and remains marked in development.
