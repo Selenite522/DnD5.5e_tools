@@ -36,7 +36,7 @@ The following differences are known from the 2024 Basic Rules and must be handle
 | Grappling and shoving | Treat these as options within the Unarmed Strike rules, not special attacks replacing attacks under the old contested-check procedure. |
 | Hide | Use the 2024 Hide action requirements and the hidden condition interaction; do not retain the old general Stealth-check summary. |
 | Help | Include the 2024 first-aid option as well as assistance with checks and attack rolls. |
-| Exhaustion | Use the 10-level? No — the 2024 condition has six levels, with D20 Test and Speed penalties scaling by level. |
+| Exhaustion | Use six cumulative levels, with a −2 penalty to D20 Tests and a 5-foot Speed reduction per level. |
 | Grappled | Update the condition and escape procedure to the 2024 glossary. |
 | Prone | Update the righting-yourself movement cost and wording. |
 | Invisible | Reflect the 2024 condition's relationship to hiding and the Invisible condition. |
@@ -66,3 +66,16 @@ The original project's MIT licence must remain with the adapted code. The 2024 r
 - Entries link to a source reference and identify the relevant book/section or page where practical.
 - The interface works on mobile and desktop.
 - Adding a Dark Matter rules module does not require rewriting the shared interface.
+
+
+## Verification pass — December 2026
+
+The initial Actions and Conditions modules were cross-checked against the official 2024 Rules Glossary and Playing the Game chapter. Corrections made in this pass:
+
+- Stunned: removed the inaccurate claim that the creature can move by crawling; the condition applies Incapacitated and the listed saving-throw and attack effects.
+- Unconscious: explicitly includes Speed 0, the Prone and Incapacitated conditions, and remaining Prone when the condition ends.
+- Magic: clarified that this action is for spells with an action casting time and features or magic items that specifically require the Magic action.
+- Ready: clarified the movement option, trigger timing, and spell Concentration duration.
+- Help: removed a first-aid claim not supported by the glossary entry used as the module's source.
+
+Primary references: [2024 Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary) and [Playing the Game](https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game).
