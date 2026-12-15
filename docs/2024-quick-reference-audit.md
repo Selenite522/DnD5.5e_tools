@@ -150,3 +150,25 @@ Second-pass verified corrections:
 Sources: D&D Beyond 2024 Basic Rules — Rules Glossary and Playing the Game; D&D Beyond 2024 Basic Rules — Spells.
 
 - **Attack / Unarmed Strike:** added the three Unarmed Strike options (damage, grapple, shove), including the saving throw DC and free-hand/size requirement for grappling.
+
+
+## Conditions and Environmental Effects audit — December 2026
+
+Cross-checked all 15 condition entries and all environmental entries against the official 2024 Rules Glossary.
+
+Corrections:
+- Grappled: distinguished the general grapple escape DC (set by the effect) from the Unarmed Strike formula; retained the action/check and automatic end conditions in the detail.
+- Invisible: clarified that its Advantage/Disadvantage attack benefits do not apply against a creature that can somehow see the Invisible creature.
+- Petrified: removed the unsupported claim that the creature is unaware of its surroundings; the official condition states transformation, Incapacitated, Speed 0, attack/save effects, Resistance, and Poisoned immunity.
+- Malnutrition: added the complete food-needs-by-size values, including Gargantuan (64 pounds).
+
+Verified without changes:
+- All 15 condition names and their main effects.
+- Exhaustion's six-level progression and recovery.
+- Burning damage and extinguishing methods.
+- Dehydration thresholds and water requirements.
+- Falling damage cap, Prone result, and liquid landing Reaction.
+- Suffocation breath duration, Exhaustion timing, and recovery.
+- Light, obscuration, cover, Darkvision, Blindsight, Tremorsense, and Truesight summaries.
+
+Primary source: [2024 Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary), including the entries for each condition, hazard, sense, and cover.
