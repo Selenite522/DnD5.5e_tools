@@ -109,3 +109,22 @@ Search and Study were also tightened to match the 2024 glossary tables: Search u
 ## Environmental hazards and final data integrity pass — December 2026
 
 Added Dehydration and Malnutrition alongside Falling, Burning, and Suffocation. Expanded the standard Unarmed Strike grapple escape DC, clarified that Difficult Terrain does not stack, and verified all 59 entries across the six modules have icons present in the original icon stylesheet. The 2024 ruleset manifest is now version 0.3.0 and remains marked in development.
+
+
+## Rules audit — first verified corrections
+
+Compared the six rules modules with the official 2024 D&D Beyond Basic Rules Rules Glossary, Playing the Game, Equipment, and the 2024 Player's Handbook errata.
+
+Verified and corrected:
+- **Movement / Moving around Creatures:** replaced the incorrect statement that ending a turn in another creature's space causes Prone with the actual rule: a creature can't willingly end its move in another creature's space.
+- **Bonus Actions / Light property:** clarified that the extra Light-weapon attack normally uses a Bonus Action and that its damage omits the ability modifier unless negative. Nick mastery can move that extra attack into the Attack action once per turn.
+- **Help:** made the attack-assistance expiry explicit.
+- **Study:** expanded the listed knowledge areas to include the official creature-type examples, planes of existence, holy symbols, cults, and gadgetry.
+
+Other checks from this pass:
+- The six sections' entry counts match the intended 2024 action/condition/hazard lists.
+- Search uses the four official suggested skills (Insight, Medicine, Perception, Survival); Investigation is correctly part of Study, not Search.
+- Reaction refresh timing, Hide wording, Suffocation, Falling, Burning, Dehydration, Malnutrition, and the 2024 condition effects checked against the glossary.
+- The official PHB errata's Hide and Grappling clarifications were considered.
+
+Sources: https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary ; https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game ; https://www.dndbeyond.com/sources/dnd/br-2024/equipment ; https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
