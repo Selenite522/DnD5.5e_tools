@@ -108,7 +108,7 @@ Search and Study were also tightened to match the 2024 glossary tables: Search u
 
 ## Environmental hazards and final data integrity pass — December 2026
 
-Added Dehydration and Malnutrition alongside Falling, Burning, and Suffocation. Expanded the standard Unarmed Strike grapple escape DC, clarified that Difficult Terrain does not stack, and verified all 59 entries across the six modules have icons present in the original icon stylesheet. The 2024 ruleset manifest is now version 0.3.0 and remains marked in development.
+Added Dehydration and Malnutrition alongside Falling, Burning, and Suffocation. Expanded the standard Unarmed Strike grapple escape DC, clarified that Difficult Terrain does not stack, and verified all 61 entries across the six modules have icons present in the original icon stylesheet. The 2024 ruleset manifest is now version 0.3.0 and remains marked in development.
 
 
 ## Rules audit — first verified corrections
