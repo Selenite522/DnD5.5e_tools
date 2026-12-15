@@ -148,3 +148,5 @@ Second-pass verified corrections:
 - **Bonus-action spellcasting:** corrected the summary to the 2024 rule: only one spell slot can be expended to cast a spell on a turn. This is not the 2014 restriction against casting another spell except an action cantrip.
 
 Sources: D&D Beyond 2024 Basic Rules — Rules Glossary and Playing the Game; D&D Beyond 2024 Basic Rules — Spells.
+
+- **Attack / Unarmed Strike:** added the three Unarmed Strike options (damage, grapple, shove), including the saving throw DC and free-hand/size requirement for grappling.
