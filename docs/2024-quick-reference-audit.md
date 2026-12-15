@@ -174,3 +174,16 @@ Verified without changes:
 Primary source: [2024 Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary), including the entries for each condition, hazard, sense, and cover.
 
 - **Cover terminology:** changed the entry label from “Full Cover” to the official 2024 term, “Total Cover.”
+
+
+## Full rules recheck — cross-section corrections and open verification
+
+A fresh read of all six committed modules was compared against the D&D Beyond 2024 Basic Rules Rules Glossary and Playing the Game chapter.
+
+Confirmed correction:
+- **Help vs. first aid:** the Help action has two options in the Rules Glossary: assist an ability check or assist an attack roll. Administering first aid to an Unconscious creature is a separate action in the “Knocking Out a Creature” rule. The quick-reference text now labels it separately instead of presenting it as a Help option.
+
+Important source limitation:
+- The official PHB errata PDF currently located during this pass is v1.0. A secondary reference reports a v2.0 update in October 2026 changing the first-aid rule to require the creature to be within 5 feet, but I could not locate the primary v2.0 PDF to verify that change directly. The current quick-reference retains the Basic Rules wording and should not be considered fully errata-verified on this point until the primary errata is checked.
+
+Other module entries were reviewed against the retrieved glossary text. This is a rules-content recheck, not the final structural/completeness audit.
