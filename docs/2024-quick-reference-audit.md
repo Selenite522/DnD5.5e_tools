@@ -35,7 +35,7 @@ The following differences are known from the 2024 Basic Rules and must be handle
 | Actions | Replace the 2014 action list with the 2024 list, including Influence, Magic, Study, and Utilize. |
 | Grappling and shoving | Treat these as options within the Unarmed Strike rules, not special attacks replacing attacks under the old contested-check procedure. |
 | Hide | Use the 2024 Hide action requirements and the hidden condition interaction; do not retain the old general Stealth-check summary. |
-| Help | Use the 2024 options: assist an ability check using one of your skill or tool proficiencies, or assist an attack roll by distracting an enemy. |
+| Help | Include assistance with ability checks and attack rolls, stabilizing a creature at 0 Hit Points, and administering first aid after a melee knockout. |
 | Exhaustion | Use six cumulative levels, with a −2 penalty to D20 Tests and a 5-foot Speed reduction per level. |
 | Grappled | Update the condition and escape procedure to the 2024 glossary. |
 | Prone | Update the righting-yourself movement cost and wording. |
@@ -100,7 +100,7 @@ A subsequent consistency check also verified every data icon against the origina
 
 Added the 2024 rules for moving through other creatures' spaces and three core environmental hazards: Falling, Burning, and Suffocation. Expanded the Influence action to include the creature's attitude and the relevant ability checks. Clarified weapon equip/unequip timing during the Attack action and added the Speed 0 effect to Paralyzed.
 
-The Help action includes assistance with ability checks and attack rolls, and the 2024 Playing the Game rules also identify stabilizing a creature at 0 Hit Points as a Help use. The action table also includes administering first aid to a creature knocked Unconscious by a melee attack; the successful DC 10 Wisdom (Medicine) check ends that Unconscious condition early.
+The Help action includes assistance with ability checks and attack rolls, and can be used to stabilize a creature at 0 Hit Points. The “Knocking Out a Creature” rule separately defines administering first aid to a creature knocked Unconscious by a melee attack; the action table lists first aid as a Help use. A successful DC 10 Wisdom (Medicine) check ends that Unconscious condition early.
 
 
 Search and Study were also tightened to match the 2024 glossary tables: Search uses a Wisdom check with suggested skills for state of mind, ailments, concealed things, tracks, or food; Study uses an Intelligence check with suggested knowledge areas. Influence now includes attitude modifiers, the default DC, and the retry delay after a failed check.
