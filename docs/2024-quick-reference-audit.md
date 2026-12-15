@@ -138,3 +138,13 @@ Further corrections in the same audit pass:
 - **Opportunity Attack:** added the exceptions for teleportation and movement that doesn't use movement, an action, or a Reaction.
 
 The first detailed pass is complete for Movement, Actions, Bonus Actions, Reactions, Conditions, and Environmental Effects. Remaining work is a second-pass completeness check, including action edge cases, hazard quantities, and presentation-level wording. The branch remains in development; this is not a release sign-off.
+
+
+Second-pass verified corrections:
+- **Movement:** restored the official rule that movement can be split before and after an action, Bonus Action, or Reaction taken on the same turn. The previous pass had incorrectly removed Reaction from this list. Also restored the special case: if a creature somehow ends its turn in another creature's space, it has the Prone condition unless Tiny or larger than that creature.
+- **Dash:** included the option to use a special Speed, such as Fly or Swim, instead of normal Speed when calculating extra movement.
+- **Help:** added the Help action's use to stabilize a creature at 0 Hit Points (DC 10 Wisdom (Medicine) check).
+- **Opportunity Attacks:** clarified that teleportation doesn't provoke, and that forced movement not using the target's movement, action, Bonus Action, or Reaction doesn't provoke.
+- **Bonus-action spellcasting:** corrected the summary to the 2024 rule: only one spell slot can be expended to cast a spell on a turn. This is not the 2014 restriction against casting another spell except an action cantrip.
+
+Sources: D&D Beyond 2024 Basic Rules — Rules Glossary and Playing the Game; D&D Beyond 2024 Basic Rules — Spells.
