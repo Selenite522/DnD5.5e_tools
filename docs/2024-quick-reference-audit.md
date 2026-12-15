@@ -172,3 +172,5 @@ Verified without changes:
 - Light, obscuration, cover, Darkvision, Blindsight, Tremorsense, and Truesight summaries.
 
 Primary source: [2024 Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary), including the entries for each condition, hazard, sense, and cover.
+
+- **Cover terminology:** changed the entry label from “Full Cover” to the official 2024 term, “Total Cover.”
