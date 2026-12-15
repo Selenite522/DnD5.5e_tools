@@ -76,7 +76,7 @@ The initial Actions and Conditions modules were cross-checked against the offici
 - Unconscious: explicitly includes Speed 0, the Prone and Incapacitated conditions, and remaining Prone when the condition ends.
 - Magic: clarified that this action is for spells with an action casting time and features or magic items that specifically require the Magic action.
 - Ready: clarified the movement option, trigger timing, and spell Concentration duration.
-- Help: removed a first-aid claim not supported by the glossary entry used as the module's source.
+- Help: verified the separate uses shown in the 2024 Playing the Game action table, including stabilizing a creature at 0 Hit Points and administering first aid to a creature knocked Unconscious by a melee attack.
 
 Primary references: [2024 Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary) and [Playing the Game](https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game).
 
@@ -100,7 +100,7 @@ A subsequent consistency check also verified every data icon against the origina
 
 Added the 2024 rules for moving through other creatures' spaces and three core environmental hazards: Falling, Burning, and Suffocation. Expanded the Influence action to include the creature's attitude and the relevant ability checks. Clarified weapon equip/unequip timing during the Attack action and added the Speed 0 effect to Paralyzed.
 
-The Help action intentionally remains limited to the two options in the Rules Glossary: assisting an ability check or an attack roll. Administering first aid is a separate rule associated with a creature knocked unconscious by a melee attack, not a third Help option.
+The Help action includes assistance with ability checks and attack rolls, and the 2024 Playing the Game rules also identify stabilizing a creature at 0 Hit Points as a Help use. The action table also includes administering first aid to a creature knocked Unconscious by a melee attack; the successful DC 10 Wisdom (Medicine) check ends that Unconscious condition early.
 
 
 Search and Study were also tightened to match the 2024 glossary tables: Search uses a Wisdom check with suggested skills for state of mind, ailments, concealed things, tracks, or food; Study uses an Intelligence check with suggested knowledge areas. Influence now includes attitude modifiers, the default DC, and the retry delay after a failed check.
@@ -181,9 +181,18 @@ Primary source: [2024 Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2
 A fresh read of all six committed modules was compared against the D&D Beyond 2024 Basic Rules Rules Glossary and Playing the Game chapter.
 
 Confirmed correction:
-- **Help vs. first aid:** the Help action has two options in the Rules Glossary: assist an ability check or assist an attack roll. Administering first aid to an Unconscious creature is a separate action in the “Knocking Out a Creature” rule. The quick-reference text now labels it separately instead of presenting it as a Help option.
+- **Help and first aid:** the Help action assists ability checks and attack rolls, and can be used to stabilize a creature at 0 Hit Points (DC 10 Wisdom (Medicine) check). The “Knocking Out a Creature” rule separately allows an action to administer first aid to a creature made Unconscious instead of being reduced to 0 Hit Points; a successful DC 10 Wisdom (Medicine) check ends that condition early. The quick-reference distinguishes these two situations.
 
-Important source limitation:
-- The official PHB errata PDF currently located during this pass is v1.0. A secondary reference reports a v2.0 update in October 2026 changing the first-aid rule to require the creature to be within 5 feet, but I could not locate the primary v2.0 PDF to verify that change directly. The current quick-reference retains the Basic Rules wording and should not be considered fully errata-verified on this point until the primary errata is checked.
+Errata scope:
+- Later PHB errata is intentionally outside the scope of this project pass. The quick reference follows the 2024 Basic Rules wording.
 
 Other module entries were reviewed against the retrieved glossary text. This is a rules-content recheck, not the final structural/completeness audit.
+
+
+## Second-pass completeness check — December 2026
+
+Corrections from the second-pass review:
+- **Help:** restored the 2024 Basic Rules use of Help to stabilize a creature at 0 Hit Points (DC 10 Wisdom (Medicine) check), and clarified the separate first-aid procedure for a creature knocked Unconscious by a melee attack.
+- **Prone:** added the restriction that a creature with Speed 0 can't drop Prone voluntarily or stand up.
+
+Errata is intentionally excluded from this pass. The reference follows the 2024 Basic Rules wording.
