@@ -128,3 +128,13 @@ Other checks from this pass:
 - The official PHB errata's Hide and Grappling clarifications were considered.
 
 Sources: https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary ; https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game ; https://www.dndbeyond.com/sources/dnd/br-2024/equipment ; https://media.dndbeyond.com/compendium-images/errata/PHB-24/PHB-2024_v1.pdf
+
+
+Further corrections in the same audit pass:
+- **Moving around Creatures:** removed the duplicated sentence and confirmed the rule is that you cannot willingly end your move in another creature's space. The 2024 rule does not impose Prone for doing so.
+- **Dash:** removed a misleading statement that Dash lets you choose a special Speed when taking the action; Dash grants extra movement equal to Speed after modifiers.
+- **Offhand Attack:** clarified the sequence for the Light property, the damage-modifier exception, and the once-per-turn Nick mastery interaction.
+- **Petrified:** added the weight increase and cessation of aging.
+- **Opportunity Attack:** added the exceptions for teleportation and movement that doesn't use movement, an action, or a Reaction.
+
+The first detailed pass is complete for Movement, Actions, Bonus Actions, Reactions, Conditions, and Environmental Effects. Remaining work is a second-pass completeness check, including action edge cases, hazard quantities, and presentation-level wording. The branch remains in development; this is not a release sign-off.
